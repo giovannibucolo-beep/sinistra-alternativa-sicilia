@@ -17,7 +17,11 @@ OUT = RADICE / 'pubblico'
 TESTA = {'User-Agent': 'Mozilla/5.0 (compatible; SinistraAlternativaSicilia/1.0; controllo collegamenti)'}
 ATTESA = 25
 # i servizi di condivisione non sono fonti: sono pulsanti, e rispondono solo al browser
-SALTA = ('wa.me', 't.me/share', 'facebook.com/sharer', 'creativecommons.org/licenses')
+SALTA = ['wa.me', 't.me/share', 'facebook.com/sharer', 'creativecommons.org/licenses']
+# Le guide dei browser nella pagina dei cookie non sono fonti di un articolo: sono istruzioni
+# generiche. Rispondono 404 a chi chiama da un centro dati — verificato: dal browser di una
+# persona si aprono — e lasciarle dentro vorrebbe dire un falso allarme ogni lunedì.
+SALTA += ['support.google.com', 'support.apple.com', 'support.microsoft.com', 'support.mozilla.org']
 
 if not OUT.exists():
     raise SystemExit('Prima costruisci il sito: python3 costruisci.py')
