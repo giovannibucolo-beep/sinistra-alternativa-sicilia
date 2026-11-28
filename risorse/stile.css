@@ -121,7 +121,7 @@ figure.foto { margin: 0; }
 /* ---------- apertura (home) ---------- */
 .apertura { display: flex; flex-direction: column; border-bottom: 10px solid var(--rosso);
   color: #fff; background-color: #0B0B0B;
-  background-image: linear-gradient(180deg, rgba(0,0,0,.80) 0%, rgba(0,0,0,.62) 55%, rgba(0,0,0,.74) 100%), url(img/sfondo-portella.jpg);
+  background-image: url(img/sfondo-portella.jpg);
   background-size: cover; background-position: center; }
 .apertura .sx { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 36px var(--lato) 40px; text-align: center; color: #fff; }
 .apertura .sx h1 { color: #fff; }
@@ -139,7 +139,6 @@ html:not(.js) .apertura .verbi li { color: #fff; }
 .apertura .dx { display: none; }
 @media (min-width: 1000px) {
   .apertura { flex-direction: row; min-height: calc(100svh - var(--hh)); }
-  .apertura { background-image: linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.82) 30%, rgba(0,0,0,.50) 52%, rgba(0,0,0,.20) 72%, rgba(0,0,0,.10) 100%), url(img/sfondo-portella.jpg); }
   .apertura .sx { flex: 3 1 0; align-items: flex-start; justify-content: center; text-align: left; padding: 32px var(--lato); }
   .apertura h1 { align-items: flex-start; } .apertura h1 img { width: min(clamp(280px, 28vw, 440px), 40svh); }
   .azioni { justify-content: flex-start; } .azioni .btn { flex: 0 0 auto; }
