@@ -317,7 +317,8 @@ guscio.configura(SITO=SITO, BASE=BASE, OUT=OUT, RIS=RIS, MENU=MENU, PAGINE_FATTE
 pagina('index.html', SITO['nome'], SITO['descrizione'], f'''<section class="apertura schermo-a">
 <div class="sx"><h1>La Sicilia che <img src="{{r}}risorse/loghi/sa-monogramma-bianco.svg" alt="SA" width="649" height="418"></h1>
 <ul class="verbi">{verbi}</ul>
-<div class="azioni"><a class="btn" href="{{r}}aderisci.html">Aderisci ora</a><a class="btn b2" href="{{r}}programma/index.html">Il programma</a></div></div>
+<div class="azioni"><a class="btn" href="{{r}}aderisci.html">Aderisci ora</a><a class="btn b2" href="{{r}}programma/index.html">Il programma</a></div>
+<p class="dove">Portella della Ginestra, 1&#176; maggio 1947</p></div>
 <div class="dx"><img src="{{r}}risorse/loghi/sa-contrassegno.svg" alt="Contrassegno {e(SITO['nome_logo'])}" width="430" height="430"></div>
 </section>''' + S(f'<div class="capo"><div><h2>{sa("La Sicilia che sa")}</h2></div><a href="{{r}}programma/index.html">Tutto il programma →</a></div>{striscia_p}') + S(f'<div class="capo"><div><h2>Che cosa succede</h2></div><a href="{{r}}notizie/index.html">Tutte le notizie →</a></div><ul class="griglia tre">{"".join(scheda_notizia(n) for n in NOTIZIE[:3])}</ul>', 'carta') + S(f'<div class="capo"><div><h2>Perché adesso</h2></div><a href="{{r}}chi-siamo.html">Chi siamo →</a></div>{NUMERI}') + S(f'{prossimo}<div class="capo"><div><h2>Nove province, un tavolo in ognuna</h2></div><a href="{{r}}territori/index.html">Tutti i territori →</a></div>{mappa()}') + ADERISCI,
        dati={'@context': 'https://schema.org', '@type': 'Organization', 'name': SITO['nome'], 'alternateName': 'Sinistra Alternativa Sicilia', 'areaServed': 'Sicilia', 'url': BASE, 'logo': BASE + 'risorse/loghi/sa-contrassegno.png', 'description': SITO['descrizione']})
