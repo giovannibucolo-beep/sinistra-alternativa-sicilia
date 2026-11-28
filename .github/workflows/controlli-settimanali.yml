@@ -32,11 +32,17 @@ jobs:
         run: python3 costruisci.py
       - name: Le fonti citate rispondono ancora?
         id: collegamenti
-        run: python3 strumenti/prova_collegamenti.py | tee /tmp/collegamenti.txt
+        # set -o pipefail: senza, l'esito del passo sarebbe quello di tee e un esame
+        # fallito risulterebbe riuscito
+        run: |
+          set -o pipefail
+          python3 strumenti/prova_collegamenti.py | tee /tmp/collegamenti.txt
       - name: Il sito si vede su Safari (motore WebKit)?
         if: always()
         id: safari
-        run: python3 strumenti/prova_resa.py --webkit | tee /tmp/safari.txt
+        run: |
+          set -o pipefail
+          python3 strumenti/prova_resa.py --webkit | tee /tmp/safari.txt
       - name: Se qualcosa non va, apri una segnalazione
         if: failure()
         env:
