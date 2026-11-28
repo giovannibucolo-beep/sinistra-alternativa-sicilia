@@ -25,7 +25,24 @@ jobs:
         run: python3 costruisci.py
       - name: Controlla collegamenti, titoli e anteprime
         run: python3 controlla.py
-      - name: Pubblica
+      # Da quando esistono le due chiavi di Cloudflare, il sito va li: e l'unico posto che
+      # sa chiedere chi sei prima di consegnare le pagine. Finche non ci sono, questo passo
+      # si salta da solo e la pubblicazione resta su GitHub Pages: nessun giorno di buco.
+      - name: Pubblica su Cloudflare Pages (dietro la pagina di accesso)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != ''
+        # wrangler bloccato a una versione precisa, come le azioni: niente aggiornamenti
+        # di terzi che entrano da soli nella pubblicazione.
+        run: npx --yes wrangler@4.169.0 pages deploy pubblico --project-name=sinistra-alternativa-sicilia --branch=main --commit-dirty=true
+
+      - name: Pubblica su GitHub Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        # Si spegne da solo il giorno in cui Cloudflare e attivo: cosi non resta in rete
+        # una seconda copia aperta a chiunque, davanti alla quale la porta non serve a niente.
+        if: env.CLOUDFLARE_API_TOKEN == ''
         run: |
           cd pubblico
           git init -q -b gh-pages

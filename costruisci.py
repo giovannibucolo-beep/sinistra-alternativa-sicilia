@@ -580,7 +580,9 @@ VOCI_LEGALI = {
     'committente': SITO['committente'] if SITO['committente'] != 'nome da indicare' else MANCA.strip('*'),
     'incaricati': LG.get('incaricati') or MANCA, 'servizio_modulo': LG.get('servizio_modulo') or (MANCA if SITO['modulo'].get('invia_a') else 'nessuno, per ora: il modulo non è ancora collegato'),
     'conservazione': LG.get('conservazione') or 'Durata ' + MANCA + ' dal coordinamento. In ogni caso i dati si cancellano appena lo chiedi.',
-    'ospite': 'oggi GitHub Pages, della società statunitense GitHub' if 'github.io' in BASE else 'il fornitore dello spazio web',
+    'ospite': ('oggi GitHub Pages, della società statunitense GitHub' if 'github.io' in BASE
+               else 'oggi Cloudflare Pages, della società statunitense Cloudflare' if 'pages.dev' in BASE or 'cloudflare' in BASE
+               else 'il fornitore dello spazio web'),
     'stato_modulo': 'Oggi il modulo di adesione **non invia e non conserva nulla**: questa informativa descrive come funzionerà quando verrà collegato. Le voci «da indicare» vanno decise dal coordinamento prima di quel momento.' if not SITO['modulo'].get('invia_a') else 'Il modulo di adesione è attivo.',
     'stato_sito': 'Questa è una bozza. I contatti del coordinamento non sono ancora pubblicati, il programma è in discussione nei tavoli e attende il voto dell’assemblea, e il modulo di adesione non è ancora collegato a nessun servizio: non invia e non conserva nulla.' if SITO['bozza'] else f"Versione {SITO['versione']}.",
     'oggi': data_estesa(OGGI),

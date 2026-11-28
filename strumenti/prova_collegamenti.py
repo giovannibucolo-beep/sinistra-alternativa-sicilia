@@ -26,11 +26,17 @@ SALTA += ['support.google.com', 'support.apple.com', 'support.microsoft.com', 's
 if not OUT.exists():
     raise SystemExit('Prima costruisci il sito: python3 costruisci.py')
 
+# Gli indirizzi del sito stesso non sono fonti da controllare: qui c'è quello di oggi,
+# comunque si chiami il posto dove il sito è pubblicato.
+import json
+NOSTRO = json.loads((RADICE / 'contenuti' / 'sito.json').read_text(encoding='utf-8'))['indirizzo']
+CASA = NOSTRO.replace('https://', '').split('/')[0]
+
 dove = {}
 for f in sorted(OUT.rglob('*.html')):
     for u in re.findall(r'href="(https?://[^"]+)"', f.read_text(encoding='utf-8')):
         u = u.split('#')[0]
-        if 'github.io' in u or any(s in u for s in SALTA):
+        if CASA in u or any(s in u for s in SALTA):
             continue
         dove.setdefault(u, set()).add(f.relative_to(OUT).as_posix())
 

@@ -178,3 +178,11 @@ Nero di base, rosso SA (#EC3657) per accenti e pulsanti, cremisi (#B01030) per l
     bloccare la pubblicazione ma non possono restare incontrollate: che le fonti citate negli
     articoli rispondano ancora, e che il sito si veda sul motore di Safari (metà della Sicilia
     ha un iPhone). Se qualcosa non va apre una segnalazione sul deposito.
+
+36. **Dove vive il sito.** Finché il coordinamento ci lavora, il sito sta su Cloudflare Pages
+    dietro una pagina di accesso (Cloudflare Access, elenco di email). La pubblicazione cambia
+    strada da sola: se nei segreti di GitHub ci sono `CLOUDFLARE_API_TOKEN` e
+    `CLOUDFLARE_ACCOUNT_ID` il sito va su Cloudflare e GitHub Pages si spegne, altrimenti
+    resta su GitHub Pages. Quando cambia l'indirizzo va cambiato `indirizzo` in
+    `contenuti/sito.json` e `site_url` in `admin/config.yml`: da lì dipendono collegamenti
+    interni, anteprime social, sitemap e la pagina della privacy.
