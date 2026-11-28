@@ -315,7 +315,7 @@ guscio.configura(SITO=SITO, BASE=BASE, OUT=OUT, RIS=RIS, MENU=MENU, PAGINE_FATTE
 
 
 pagina('index.html', SITO['nome'], SITO['descrizione'], f'''<section class="apertura schermo-a">
-<div class="sx"><h1>La Sicilia che <img src="{{r}}risorse/loghi/sa-monogramma-bianco.svg" alt="SA" width="649" height="418"></h1>
+<div class="sx"><h1>La Sicilia che <img src="{{r}}risorse/loghi/sa-monogramma.svg" alt="SA" width="649" height="418"></h1>
 <ul class="verbi">{verbi}</ul>
 <div class="azioni"><a class="btn" href="{{r}}aderisci.html">Aderisci ora</a><a class="btn b2" href="{{r}}programma/index.html">Il programma</a></div>
 <p class="dove">Portella della Ginestra, 1&#176; maggio 1947</p></div>
