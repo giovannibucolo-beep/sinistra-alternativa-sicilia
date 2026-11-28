@@ -315,7 +315,7 @@ guscio.configura(SITO=SITO, BASE=BASE, OUT=OUT, RIS=RIS, MENU=MENU, PAGINE_FATTE
 
 
 pagina('index.html', SITO['nome'], SITO['descrizione'], f'''<section class="apertura schermo-a">
-<div class="sx"><h1>La Sicilia che <img src="{{r}}risorse/loghi/sa-monogramma.svg" alt="SA" width="649" height="418"></h1>
+<div class="sx"><h1>La Sicilia che <img src="{{r}}risorse/loghi/sa-monogramma-bianco.svg" alt="SA" width="649" height="418"></h1>
 <ul class="verbi">{verbi}</ul>
 <div class="azioni"><a class="btn" href="{{r}}aderisci.html">Aderisci ora</a><a class="btn b2" href="{{r}}programma/index.html">Il programma</a></div></div>
 <div class="dx"><img src="{{r}}risorse/loghi/sa-contrassegno.svg" alt="Contrassegno {e(SITO['nome_logo'])}" width="430" height="430"></div>
@@ -660,6 +660,8 @@ def dove_usata(file):
         v = next((x for n, x in TERRITORI.items() if slug(n) == file[10:]), None)
         nome = next((n for n in TERRITORI if slug(n) == file[10:]), '')
         return (v['indirizzo'], f'Provincia di {nome}') if v else None
+    if file == 'sfondo-portella':
+        return ('index.html', 'Pagina iniziale, sfondo dell’apertura')
     v = next((x for x in NOTIZIE if x['file'] == file), None)
     return (f'notizie/{file}.html', v['titolo']) if v else None
 

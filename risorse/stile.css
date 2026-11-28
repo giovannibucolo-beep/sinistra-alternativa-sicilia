@@ -120,7 +120,15 @@ figure.foto { margin: 0; }
 
 /* ---------- apertura (home) ---------- */
 .apertura { display: flex; flex-direction: column; border-bottom: 10px solid var(--rosso); }
-.apertura .sx { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 36px var(--lato) 40px; text-align: center; }
+.apertura .sx { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 36px var(--lato) 40px; text-align: center;
+  color: #fff; background-color: #0B0B0B;
+  background-image: linear-gradient(180deg, rgba(0,0,0,.90) 0%, rgba(0,0,0,.74) 60%, rgba(0,0,0,.80) 100%), url(img/sfondo-portella.jpg);
+  background-size: cover; background-position: center; }
+.apertura .sx h1 { color: #fff; }
+.apertura .verbi li { color: rgba(255,255,255,.62); } .apertura .verbi li.on { color: #fff; }
+html:not(.js) .apertura .verbi li { color: #fff; }
+.apertura .btn.b2 { color: #fff; background: transparent; border-color: #fff; }
+@media (hover: hover) { .apertura .btn:hover { box-shadow: 6px 6px 0 var(--rosso); } }
 .apertura h1 { display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: clamp(22px, 6vw, 40px); font-weight: 800; letter-spacing: 1px; color: var(--rosso); }
 .apertura h1 img { width: min(72vw, 400px); }
 .verbi { display: flex; flex-direction: column; gap: 2px; font-size: clamp(20px, 5.4vw, 30px); font-weight: 800; line-height: 1.22; }
@@ -129,7 +137,8 @@ figure.foto { margin: 0; }
 .apertura .dx { display: none; }
 @media (min-width: 1000px) {
   .apertura { flex-direction: row; min-height: calc(100svh - var(--hh)); }
-  .apertura .sx { flex: 3 1 0; align-items: flex-start; justify-content: center; text-align: left; padding: 32px var(--lato); }
+  .apertura .sx { flex: 3 1 0; align-items: flex-start; justify-content: center; text-align: left; padding: 32px var(--lato);
+    background-image: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.78) 55%, rgba(0,0,0,.52) 100%), url(img/sfondo-portella.jpg); }
   .apertura h1 { align-items: flex-start; } .apertura h1 img { width: min(clamp(280px, 28vw, 440px), 40svh); }
   .azioni { justify-content: flex-start; } .azioni .btn { flex: 0 0 auto; }
   .apertura .dx { flex: 2 1 0; display: flex; align-items: center; justify-content: center; padding: 40px 40px 40px 90px; background: var(--rosso); clip-path: polygon(24% 0, 100% 0, 100% 100%, 0 100%); }
