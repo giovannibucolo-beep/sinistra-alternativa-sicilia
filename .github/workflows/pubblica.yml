@@ -35,7 +35,11 @@ jobs:
         if: env.CLOUDFLARE_API_TOKEN != '' && env.CLOUDFLARE_ACCOUNT_ID != ''
         # wrangler bloccato a una versione precisa, come le azioni: niente aggiornamenti
         # di terzi che entrano da soli nella pubblicazione.
-        run: npx --yes wrangler@4.169.0 pages deploy pubblico --project-name=sinistra-alternativa-sicilia --branch=main --commit-dirty=true
+        run: |
+          # Il progetto puo non esistere ancora: crearlo qui evita un caricamento a mano.
+          # Se c'e gia, il comando fallisce e va bene cosi.
+          npx --yes wrangler@4.169.0 pages project create sinistra-alternativa-sicilia --production-branch=main || true
+          npx --yes wrangler@4.169.0 pages deploy pubblico --project-name=sinistra-alternativa-sicilia --branch=main --commit-dirty=true
 
       - name: Pubblica su GitHub Pages
         env:

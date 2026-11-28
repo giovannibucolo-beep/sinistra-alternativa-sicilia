@@ -10,7 +10,7 @@ publish_mode: editorial_workflow
 media_folder: risorse/img
 public_folder: /risorse/img
 locale: it
-site_url: https://giovannibucolo-beep.github.io/sinistra-alternativa-sicilia/
+site_url: https://sinistra-alternativa-sicilia.pages.dev/
 
 collections:
   - name: notizie
