@@ -1,7 +1,9 @@
 """Scarica da Wikimedia Commons le fotografie elencate in contenuti/foto.json dentro risorse/img/.
 Gira nella pubblicazione automatica, prima di costruisci.py. Se una foto non si scarica il sito
 resta con il segnaposto: la pubblicazione non si ferma."""
-import json, pathlib, sys, urllib.parse, urllib.request
+import io, json, pathlib, sys, urllib.parse, urllib.request
+
+from PIL import Image
 
 RADICE = pathlib.Path(__file__).resolve().parent.parent
 IMG = RADICE / 'risorse' / 'img'
@@ -25,7 +27,14 @@ for f in foto:
         info = next(iter(dati['query']['pages'].values()))['imageinfo'][0]
         corpo = apri(info.get('thumburl') or info['url'])
         if corpo[:2] != b'\xff\xd8':
-            raise ValueError('non è un JPEG')
+            # su Commons anche le immagini PNG o WebP sono ammesse: si convertono in JPEG
+            with Image.open(io.BytesIO(corpo)) as immagine:
+                piatta = Image.new('RGB', immagine.size, (255, 255, 255))
+                convertita = immagine.convert('RGBA')
+                piatta.paste(convertita, mask=convertita.split()[3])
+                uscita = io.BytesIO()
+                piatta.save(uscita, 'JPEG', quality=86, optimize=True, progressive=True)
+                corpo = uscita.getvalue()
         arrivo.write_bytes(corpo)
         print(f"scaricata {arrivo.name} ({len(corpo) // 1024} KB)")
     except Exception as errore:

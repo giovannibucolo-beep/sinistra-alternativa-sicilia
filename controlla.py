@@ -2,7 +2,7 @@
 """Controlla il sito costruito in `pubblico/`. Se trova un errore esce con codice 1 e la pubblicazione si ferma.
 Solo libreria standard.  Uso:  python3 controlla.py
 """
-import pathlib, re, sys
+import os, pathlib, re, sys
 from html.parser import HTMLParser
 OUT = pathlib.Path(__file__).parent / 'pubblico'
 errori, avvisi = [], []
@@ -69,8 +69,13 @@ for f in OUT.rglob('*'):
     # i materiali da scaricare sono pesanti per natura: si scaricano apposta, non si caricano con la pagina
     if f.is_file() and f.stat().st_size > 600_000 and 'risorse/materiali/' not in f.as_posix(): avvisi.append(f'{f.relative_to(OUT)}: file pesante ({f.stat().st_size // 1024} KB)')
 if foto_mancanti:
-    avvisi.append(f'{len(foto_mancanti)} fotografie non sono sul disco locale: si scaricano in pubblicazione '
-                  f'(strumenti/scarica_foto.py per averle anche qui)')
+    if os.environ.get('CI'):
+        # In pubblicazione le foto sono già state scaricate: se qui ne manca una, il sito andrebbe
+        # online col segnaposto. Meglio fermarsi che pubblicare un articolo senza fotografia.
+        errori.append(f'{len(foto_mancanti)} fotografie non scaricate: ' + ', '.join(sorted(foto_mancanti)))
+    else:
+        avvisi.append(f'{len(foto_mancanti)} fotografie non sono sul disco locale: si scaricano in pubblicazione '
+                      f'(strumenti/scarica_foto.py per averle anche qui)')
 for a in avvisi: print('AVVISO  ', a)
 for x in errori: print('ERRORE  ', x)
 # Le intestazioni dei contenuti devono essere YAML valido: è ciò che legge anche il pannello di scrittura
