@@ -1,0 +1,24 @@
+---
+titolo: "Condono, la bozza: se la soprintendenza tace, la sanatoria scatterebbe da sola. In Sicilia le soprintendenze sono della Regione"
+data: 2026-12-07
+sintesi: "Nella bozza dell’emendamento alla manovra statale il silenzio degli uffici varrebbe come assenso anche in aree vincolate. In Sicilia quegli uffici dipendono dalla Regione."
+pilastro: "07"
+---
+
+Il 6 dicembre ANSA e il Fatto Quotidiano hanno dato conto di una nuova bozza dell’emendamento sul condono edilizio alla legge di bilancio dello Stato. Al 7 dicembre non è legge e non è nemmeno un emendamento depositato: governo e relatori hanno tempo fino al 10 dicembre per presentarlo in commissione Bilancio della Camera. Riguarda le pratiche ancora aperte dei tre vecchi condoni, del 1985, del 1994 e del 2003. Le date sono cambiate da una bozza all’altra, e quelle che seguono sono della versione circolata il 6 dicembre.
+
+Il meccanismo è questo. Le autorità che tutelano i vincoli, soprintendenze comprese, avrebbero tempo fino al 31 ottobre 2027 per dare il parere. Un parere negativo arrivato dopo non conterebbe. Senza parere, i Comuni chiuderebbero le pratiche entro il 30 aprile 2028 e il titolo in sanatoria si considererebbe formato, anche in deroga ai requisiti dei vecchi condoni. Varrebbe anche nelle aree con vincolo paesaggistico e idrogeologico. Resterebbero fuori le aree di inedificabilità assoluta e le pratiche su cui il parere negativo arriva in tempo. Secondo il Fatto Quotidiano, fino alla scadenza le demolizioni degli immobili compresi nella procedura sarebbero sospese.
+
+Ci guadagna chi ha costruito in un’area vincolata, se nessuno risponde in tempo. Paga chi vive intorno: un vincolo esiste perché quel paesaggio va protetto o perché quel terreno è fragile.
+
+Ci diranno che sono pratiche ferme da venti a oltre quarant’anni e che le famiglie hanno diritto a una risposta. È vero, ed è per questo che la risposta deve esserci: scritta, sì o no, pratica per pratica. Il silenzio-assenso non dà una risposta: trasforma in permesso il ritardo degli uffici.
+
+In Sicilia le soprintendenze non sono uffici del ministero: dipendono dall’assessorato regionale dei Beni culturali e dell’identità siciliana. Quanto personale hanno, e quindi quanto ci mettono, dipende anche dal governo regionale. Lo stesso vale per gli uffici del Corpo forestale regionale che rilasciano i nulla osta sul vincolo idrogeologico. Da subito, e a prescindere dall’emendamento, la Regione può dare a questi uffici personale e risorse dal proprio bilancio, con un obiettivo preciso: un parere scritto su ogni pratica di condono in area vincolata, a cominciare da quelle con vincolo idrogeologico. E può pubblicare subito, soprintendenza per soprintendenza, quante richieste di parere su pratiche di condono sono ferme, e poi ogni sei mesi quante hanno avuto risposta. Senza quel numero nessuno, né il governo né chi lo critica, può dire se il 31 ottobre 2027 sarebbe una scadenza o una sanatoria annunciata.
+
+All’Ars il deputato della Lega Vincenzo Figuccia, questore dell’Assemblea, ha detto il 5 dicembre che proporrà di accelerare sulle norme regionali di recepimento del condono, ricordando che resterebbero escluse le aree di inedificabilità assoluta. In Sicilia i condoni del 1985 e del 2003 sono passati da leggi regionali. Il punto è che cosa resta dentro: le aree con vincolo paesaggistico e idrogeologico che non sono di inedificabilità assoluta. Lì il silenzio-assenso non va esteso, chiunque lo proponga.
+
+C’è un precedente, e riguarda proprio questo. Nel 2022 la Corte costituzionale, con la sentenza 252, ha dichiarato illegittima la legge regionale siciliana 19 del 2021, che con una norma di interpretazione autentica riapriva i termini del condono del 2003 per le opere realizzate in aree con vincoli di inedificabilità relativa. Il motivo: contrastava con il limite posto dallo Stato a tutela dell’ambiente, l’articolo 32, comma 27, lettera d), del decreto legge 269 del 2003. Se il testo finale confermerà la deroga ai requisiti dei vecchi condoni anche nelle aree vincolate, quel limite lo toglierebbe lo Stato stesso.
+
+Dove si ferma: la legge di bilancio è dello Stato e la Regione non può modificarla. Se l’applicazione in Sicilia passerà da una norma regionale, come per i condoni precedenti, all’Ars ogni norma che estenda il silenzio-assenso alle aree vincolate va votata contro. In ogni caso l’Ars può proporre al Parlamento della Repubblica un progetto di legge, ai sensi dell’articolo 18 dello Statuto, per escludere quelle aree dal silenzio-assenso. Il Parlamento non è tenuto ad approvarlo.
+
+**Fonti:** ANSA, il Fatto Quotidiano, ilSicilia, il Giornale e AGI, 6 dicembre 2026; Quotidiano.net, 7 dicembre 2026; ilSicilia, 5 dicembre 2026; Regione Siciliana, organizzazione del dipartimento Beni culturali e informativa sul vincolo idrogeologico, 23 dicembre 2024; Corte costituzionale, sentenza n. 252 del 2022.
