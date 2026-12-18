@@ -1,6 +1,7 @@
 ---
 titolo: "Prestito d’onore, finanziati 619 studenti su 1.547. Per i 110 e lode la manovra propone 60 milioni"
 data: 2026-12-06
+pilastro: "08"
 sintesi: "Il fondo per i prestiti agli universitari è di 6 milioni e si è esaurito a meno della metà delle domande. Nella stessa manovra il premio ai laureati con lode passa da 30 a 60 milioni."
 provincia: Palermo
 ---

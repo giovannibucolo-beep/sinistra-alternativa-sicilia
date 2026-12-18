@@ -1,6 +1,7 @@
 ---
 titolo: "Condizionatori nelle scuole: per infanzia, elementari e medie i fondi finiscono il primo giorno"
 data: 2026-12-08
+pilastro: "08"
 sintesi: "Nell’elenco regionale le risorse per il primo ciclo si esauriscono alle 16.40 del 10 novembre, il giorno di apertura. Conta chi arriva prima, non chi ha più caldo."
 provincia: Palermo
 ---

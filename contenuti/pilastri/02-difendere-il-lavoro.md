@@ -3,9 +3,9 @@ numero: "02"
 titolo: Difendere il lavoro
 verbo: difendere il lavoro
 slogan: 12 euro l’ora, contratti veri, stop al caporalato.
-sintesi: Clausola sociale in ogni appalto regionale, 12 euro netti l’ora, stop ai subappalti a cascata, lotta al caporalato e al lavoro nero.
+sintesi: Clausola sociale in ogni appalto regionale, 12 euro lordi l’ora, stop ai subappalti a cascata, lotta al caporalato e al lavoro nero.
 titolo_ricerca: "Lavoro in Sicilia: salari, appalti, caporalato"
-descrizione_ricerca: Clausola sociale negli appalti regionali, 12 euro netti l’ora, stop ai subappalti a cascata, lotta al caporalato e al lavoro nero in Sicilia.
+descrizione_ricerca: Clausola sociale negli appalti regionali, 12 euro lordi l’ora, stop ai subappalti a cascata, lotta al caporalato e al lavoro nero in Sicilia.
 foto_attesa: braccianti e operai in assemblea
 ---
 
@@ -19,7 +19,7 @@ A ogni cambio di appalto chi lavora rischia il posto pur restando lo stesso serv
 ## Cosa può fare la Regione, subito
 
 - **Clausola sociale in tutti gli appalti** di Regione, aziende sanitarie e partecipate: chi subentra assume chi c’era, alle stesse condizioni.
-- **Una soglia retributiva minima nei bandi**, con l’obiettivo di 12 euro netti l’ora: ammessi solo i contratti collettivi nazionali che la rispettano. La Regione non fissa i salari — non può — ma decide a quali condizioni si lavora per lei.
+- **Una soglia retributiva minima nei bandi**, con l’obiettivo di 12 euro lordi l’ora: ammessi solo i contratti collettivi nazionali che la rispettano. La Regione non fissa i salari — non può — ma decide a quali condizioni si lavora per lei.
 - **Stop ai subappalti a cascata**: chi vince l’appalto risponde del lavoro, e non lo rivende a pezzi.
 - **Salvaguardia occupazionale nei cambi appalto**, scritta nel bando e non lasciata alla trattativa.
 - **Stabilizzazione del precariato storico** negli enti regionali e nelle partecipate.

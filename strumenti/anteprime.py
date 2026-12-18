@@ -10,7 +10,7 @@ F = lambda w: 'data:font/woff2;base64,' + base64.b64encode((RIS / 'font' / f'mon
 SA = f"<img class=sa src='{U('sa-monogramma-negativo-su-nero.svg')}'>"   # REGOLA: «SA» è il simbolo
 voci = [('generale', 'Regionali 2027', f'La Sicilia che {SA}', 'Un programma nato dalle lotte. Aderisci al coordinamento.')]
 for f in sorted((QUI / 'contenuti' / 'pilastri').glob('*.md')):
-    t = f.read_text(encoding='utf-8'); g = lambda k: re.search(rf'^{k}: (.*)$', t, re.M).group(1)
+    t = f.read_text(encoding='utf-8'); g = lambda k: re.search(rf'^{k}: (.*)$', t, re.M).group(1).strip().strip('"\'')
     voci.append(('pilastro-' + g('numero'), f"Pilastro {g('numero')} · La Sicilia che {SA}", g('verbo'), g('slogan')))
 with sync_playwright() as p:
     b = p.chromium.launch(channel='chrome', args=['--no-sandbox'])

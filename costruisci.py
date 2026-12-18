@@ -296,7 +296,7 @@ if FUTURI:
     v = FUTURI[0]
     prossimo = f'''<div class="prossimo riquadro-nero"><div><span class="k">Prossimo incontro</span><h2>{e(v['titolo'])}{segni(v)}</h2><p class="quando">{data_estesa(v['giorno'])}{' · ore ' + v['ora'] if v.get('ora') else ''} · {e(v.get('luogo', ''))}</p></div><a class="btn" href="{{r}}{v['indirizzo']}">Tutti i dettagli</a></div>'''
 def striscia_pilastri(corrente=None):
-    """I sette pilastri in fila: dalla home e da dentro ogni pilastro, per saltare dove si vuole
+    """I nove pilastri in fila: dalla home e da dentro ogni pilastro, per saltare dove si vuole
     senza tornare all'indice. Quello in cui sei è segnato."""
     voci = ''
     for x in PILASTRI:
@@ -358,7 +358,7 @@ if _mancanti:
 # Programma
 schede = ''.join(f'''<li><a class="scheda pil riv" href="{{r}}{p['indirizzo']}"><span class="tx"><span class="n">{p['numero']}</span><strong>{e(p['titolo'])}</strong><p>{e(p['sintesi'])}</p><span class="vai">Le proposte →</span></span></a></li>''' for p in PILASTRI)
 schede += '<li><span class="scheda pil nera"><span class="tx"><strong>Come si legge</strong><p>Ogni pilastro dice che cosa può fare la Regione subito e che cosa va strappato allo Stato.</p><a class="vai" href="{r}metodo.html">I due binari →</a><a class="vai" href="{r}programma/tutto.html">Tutto in una pagina →</a></span></span></li>'
-pagina('programma/index.html', 'Il programma', 'Sette pilastri per un’alternativa popolare in Sicilia: pace, lavoro, salute, acqua, diritti, accoglienza, territorio.', S(testa('Il programma', 'La Sicilia che SA', 'Sette pilastri. Bozza in attesa di approvazione del coordinamento.') + f'<ul class="griglia quattro">{schede}</ul>', 'carta fitta') + ADERISCI, 'programma', [('', 'Programma')])
+pagina('programma/index.html', 'Il programma', 'Nove pilastri per un’alternativa popolare in Sicilia: pace, lavoro, salute, acqua, diritti, accoglienza, territorio, scuola, terra.', S(testa('Il programma', 'La Sicilia che SA', 'Nove pilastri. Bozza in attesa di approvazione del coordinamento.') + f'<ul class="griglia quattro">{schede}</ul>', 'carta fitta') + ADERISCI, 'programma', [('', 'Programma')])
 for i, p in enumerate(PILASTRI):
     prima, dopo = PILASTRI[i - 1], PILASTRI[(i + 1) % len(PILASTRI)]
     incontri = [v for v in FUTURI if v.get('pilastro') == p['numero']][:2]
@@ -415,7 +415,7 @@ carta_intestata = ('<div class="intestata">'
                    '</div>')
 pie_stampa = (f'<div class="pie-stampa"><span>{e(SITO["nome"])} · Coordinamento regionale siciliano</span>'
               f'<span>{BASE.replace("https://", "").rstrip("/")}</span></div>')
-pagina('programma/tutto.html', 'Il programma completo', 'I sette pilastri in una pagina sola, da leggere di seguito o da stampare.', LIBERO(carta_intestata + testa('Il programma', 'Il programma completo', 'I sette pilastri di seguito. Bozza in attesa di approvazione del coordinamento.') + f'<div class="azioni"><button class="btn bn" type="button" data-stampa>Stampa o salva in PDF</button><a class="btn b2" href="{{r}}programma/index.html">Torna ai pilastri</a></div>{tutto}' + pie_stampa), 'programma', [('programma/index.html', 'Programma'), ('', 'Il programma completo')])
+pagina('programma/tutto.html', 'Il programma completo', 'I nove pilastri in una pagina sola, da leggere di seguito o da stampare.', LIBERO(carta_intestata + testa('Il programma', 'Il programma completo', 'I nove pilastri di seguito. Bozza in attesa di approvazione del coordinamento.') + f'<div class="azioni"><button class="btn bn" type="button" data-stampa>Stampa o salva in PDF</button><a class="btn b2" href="{{r}}programma/index.html">Torna ai pilastri</a></div>{tutto}' + pie_stampa), 'programma', [('programma/index.html', 'Programma'), ('', 'Il programma completo')])
 
 # Il metodo
 p = PAGINE['metodo']; sz = sezioni(p['corpo']); d = {t: c for t, c in sz}; nomi = [t for t, _ in sz if t]
